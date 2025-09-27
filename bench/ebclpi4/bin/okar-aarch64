@@ -1,0 +1,4 @@
+#!/bin/sh
+PATH="/root/supercop/bench/ebclpi4/bin:/usr/sfw/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin"
+export PATH
+ar "$@"

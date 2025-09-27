@@ -1,0 +1,361 @@
+=== Sat Sep 27 19:18:22 UTC 2025 === starting
+=== Sat Sep 27 19:18:22 UTC 2025 === building machineinfo
+=== Sat Sep 27 19:18:22 UTC 2025 === hostname
+ebcl-pi4
+=== Sat Sep 27 19:18:22 UTC 2025 === uname -a
+Linux ebcl-pi4 5.15.0-1065-raspi #68-Ubuntu SMP PREEMPT Tue Oct 15 19:25:34 UTC 2024 aarch64 aarch64 aarch64 GNU/Linux
+=== Sat Sep 27 19:18:22 UTC 2025 === uname -M
+uname: invalid option -- 'M'
+Try 'uname --help' for more information.
+=== Sat Sep 27 19:18:22 UTC 2025 === uname -F
+uname: invalid option -- 'F'
+Try 'uname --help' for more information.
+=== Sat Sep 27 19:18:22 UTC 2025 === /usr/sbin/lscfg | grep proc
+do: 14: /usr/sbin/lscfg: not found
+=== Sat Sep 27 19:18:22 UTC 2025 === /usr/sbin/lsattr -El proc0
+do: 16: /usr/sbin/lsattr: not found
+=== Sat Sep 27 19:18:22 UTC 2025 === cat /proc/cpuinfo
+processor	: 0
+BogoMIPS	: 108.00
+Features	: fp asimd evtstrm crc32 cpuid
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x0
+CPU part	: 0xd08
+CPU revision	: 3
+
+processor	: 1
+BogoMIPS	: 108.00
+Features	: fp asimd evtstrm crc32 cpuid
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x0
+CPU part	: 0xd08
+CPU revision	: 3
+
+processor	: 2
+BogoMIPS	: 108.00
+Features	: fp asimd evtstrm crc32 cpuid
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x0
+CPU part	: 0xd08
+CPU revision	: 3
+
+processor	: 3
+BogoMIPS	: 108.00
+Features	: fp asimd evtstrm crc32 cpuid
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x0
+CPU part	: 0xd08
+CPU revision	: 3
+
+Hardware	: BCM2835
+Revision	: c03112
+Serial		: 1000000006826515
+Model		: Raspberry Pi 4 Model B Rev 1.2
+=== Sat Sep 27 19:18:22 UTC 2025 === lscpu
+Architecture:                         aarch64
+CPU op-mode(s):                       32-bit, 64-bit
+Byte Order:                           Little Endian
+CPU(s):                               4
+On-line CPU(s) list:                  0-3
+Vendor ID:                            ARM
+Model name:                           Cortex-A72
+Model:                                3
+Thread(s) per core:                   1
+Core(s) per cluster:                  4
+Socket(s):                            -
+Cluster(s):                           1
+Stepping:                             r0p3
+CPU max MHz:                          1500.0000
+CPU min MHz:                          600.0000
+BogoMIPS:                             108.00
+Flags:                                fp asimd evtstrm crc32 cpuid
+L1d cache:                            128 KiB (4 instances)
+L1i cache:                            192 KiB (4 instances)
+L2 cache:                             1 MiB (1 instance)
+Vulnerability Gather data sampling:   Not affected
+Vulnerability Itlb multihit:          Not affected
+Vulnerability L1tf:                   Not affected
+Vulnerability Mds:                    Not affected
+Vulnerability Meltdown:               Not affected
+Vulnerability Mmio stale data:        Not affected
+Vulnerability Reg file data sampling: Not affected
+Vulnerability Retbleed:               Not affected
+Vulnerability Spec rstack overflow:   Not affected
+Vulnerability Spec store bypass:      Vulnerable
+Vulnerability Spectre v1:             Mitigation; __user pointer sanitization
+Vulnerability Spectre v2:             Vulnerable
+Vulnerability Srbds:                  Not affected
+Vulnerability Tsx async abort:        Not affected
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/intel_pt/max_nonturbo_ratio
+grep: /sys/devices/intel_pt/max_nonturbo_ratio: No such file or directory
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu3/topology/physical_package_id
+/sys/devices/system/cpu/cpu3/topology/physical_package_id:0
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu3/topology/thread_siblings_list
+/sys/devices/system/cpu/cpu3/topology/thread_siblings_list:3
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu3/topology/core_id
+/sys/devices/system/cpu/cpu3/topology/core_id:3
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu3/regs/identification
+grep: /sys/devices/system/cpu/cpu3/regs/identification: Is a directory
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/online
+/sys/devices/system/cpu/online:0-3
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu1/topology/physical_package_id
+/sys/devices/system/cpu/cpu1/topology/physical_package_id:0
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu1/topology/thread_siblings_list
+/sys/devices/system/cpu/cpu1/topology/thread_siblings_list:1
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu1/topology/core_id
+/sys/devices/system/cpu/cpu1/topology/core_id:1
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu1/regs/identification
+grep: /sys/devices/system/cpu/cpu1/regs/identification: Is a directory
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu2/topology/physical_package_id
+/sys/devices/system/cpu/cpu2/topology/physical_package_id:0
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu2/topology/thread_siblings_list
+/sys/devices/system/cpu/cpu2/topology/thread_siblings_list:2
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu2/topology/core_id
+/sys/devices/system/cpu/cpu2/topology/core_id:2
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu2/regs/identification
+grep: /sys/devices/system/cpu/cpu2/regs/identification: Is a directory
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu0/topology/physical_package_id
+/sys/devices/system/cpu/cpu0/topology/physical_package_id:0
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu0/topology/thread_siblings_list
+/sys/devices/system/cpu/cpu0/topology/thread_siblings_list:0
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu0/topology/core_id
+/sys/devices/system/cpu/cpu0/topology/core_id:0
+=== Sat Sep 27 19:18:22 UTC 2025 === grep . /dev/null /sys/devices/system/cpu/cpu0/regs/identification
+grep: /sys/devices/system/cpu/cpu0/regs/identification: Is a directory
+=== Sat Sep 27 19:18:22 UTC 2025 === sysctl hw.model
+sysctl: cannot stat /proc/sys/hw/model: No such file or directory
+=== Sat Sep 27 19:18:22 UTC 2025 === sysctl machdep.tsc_freq
+sysctl: cannot stat /proc/sys/machdep/tsc_freq: No such file or directory
+=== Sat Sep 27 19:18:22 UTC 2025 === /usr/sbin/psrinfo -v
+do: 38: /usr/sbin/psrinfo: not found
+=== Sat Sep 27 19:18:22 UTC 2025 === gcc --version
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+=== Sat Sep 27 19:18:22 UTC 2025 === g++ --version
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+=== Sat Sep 27 19:18:22 UTC 2025 === clang --version
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: aarch64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+=== Sat Sep 27 19:18:24 UTC 2025 === clang++ --version
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: aarch64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+=== Sat Sep 27 19:18:24 UTC 2025 === rustc --version
+do: 49: rustc: not found
+=== Sat Sep 27 19:18:24 UTC 2025 === cargo --version
+do: 51: cargo: not found
+=== Sat Sep 27 19:18:24 UTC 2025 === valgrind --version
+do: 54: valgrind: not found
+=== Sat Sep 27 19:18:24 UTC 2025 === valgrind --help-dyn-options
+do: 56: valgrind: not found
+=== Sat Sep 27 19:18:24 UTC 2025 === sw_vers
+do: 60: sw_vers: not found
+=== Sat Sep 27 19:18:24 UTC 2025 === system_profiler -detailLevel mini
+do: 62: system_profiler: not found
+=== Sat Sep 27 19:18:24 UTC 2025 === sysctl -n machdep.cpu.brand_string
+sysctl: cannot stat /proc/sys/machdep/cpu/brand_string: No such file or directory
+=== Sat Sep 27 19:18:24 UTC 2025 === building scripts
+=== Sat Sep 27 19:18:24 UTC 2025 === building okcompilers
+=== Sat Sep 27 19:18:24 UTC 2025 === checking gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:26 UTC 2025 === success: gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:26 UTC 2025 === checking gcc -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:26 UTC 2025 === success: gcc -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:26 UTC 2025 === checking gcc -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:27 UTC 2025 === success: gcc -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:27 UTC 2025 === checking gcc -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:27 UTC 2025 === success: gcc -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:27 UTC 2025 === checking clang -march=native -O3 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+clang: error: the clang compiler does not support '-march=native'
+=== Sat Sep 27 19:18:28 UTC 2025 === checking clang -march=native -Os -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+clang: error: the clang compiler does not support '-march=native'
+=== Sat Sep 27 19:18:28 UTC 2025 === checking clang -march=native -O2 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+clang: error: the clang compiler does not support '-march=native'
+=== Sat Sep 27 19:18:28 UTC 2025 === checking clang -march=native -O -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+clang: error: the clang compiler does not support '-march=native'
+=== Sat Sep 27 19:18:28 UTC 2025 === checking clang -mcpu=native -O3 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:29 UTC 2025 === success: clang -mcpu=native -O3 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:29 UTC 2025 === checking rustc -C target-cpu=native -C opt-level=3
+./test-okc: 4: rustc: not found
+=== Sat Sep 27 19:18:29 UTC 2025 === checking rustc -C target-cpu=native -C opt-level=s
+./test-okc: 4: rustc: not found
+=== Sat Sep 27 19:18:29 UTC 2025 === checking rustc -C target-cpu=native -C opt-level=2
+./test-okc: 4: rustc: not found
+=== Sat Sep 27 19:18:29 UTC 2025 === checking rustc -C target-cpu=native -C opt-level=1
+./test-okc: 4: rustc: not found
+=== Sat Sep 27 19:18:29 UTC 2025 === checking g++ -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:31 UTC 2025 === success: g++ -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:31 UTC 2025 === checking g++ -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:32 UTC 2025 === success: g++ -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:32 UTC 2025 === checking g++ -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:32 UTC 2025 === success: g++ -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:32 UTC 2025 === checking g++ -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:33 UTC 2025 === success: g++ -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is ok
+=== Sat Sep 27 19:18:33 UTC 2025 === checking clang++ -march=native -O3 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+clang: error: the clang compiler does not support '-march=native'
+=== Sat Sep 27 19:18:33 UTC 2025 === checking clang++ -march=native -Os -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+clang: error: the clang compiler does not support '-march=native'
+=== Sat Sep 27 19:18:33 UTC 2025 === checking clang++ -march=native -O2 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+clang: error: the clang compiler does not support '-march=native'
+=== Sat Sep 27 19:18:33 UTC 2025 === checking clang++ -march=native -O -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+clang: error: the clang compiler does not support '-march=native'
+=== Sat Sep 27 19:18:33 UTC 2025 === checking c compatibility with gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:33 UTC 2025 === checking gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:34 UTC 2025 === success: gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:34 UTC 2025 === checking gcc -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:34 UTC 2025 === success: gcc -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:34 UTC 2025 === checking gcc -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:34 UTC 2025 === success: gcc -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:34 UTC 2025 === checking gcc -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:35 UTC 2025 === success: gcc -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:35 UTC 2025 === checking clang -mcpu=native -O3 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:35 UTC 2025 === success: clang -mcpu=native -O3 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:35 UTC 2025 === checking rs compatibility with gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:35 UTC 2025 === checking cpp compatibility with gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:35 UTC 2025 === checking g++ -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:36 UTC 2025 === success: g++ -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:36 UTC 2025 === checking g++ -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:36 UTC 2025 === success: g++ -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:36 UTC 2025 === checking g++ -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:37 UTC 2025 === success: g++ -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:37 UTC 2025 === checking g++ -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall
+=== Sat Sep 27 19:18:37 UTC 2025 === success: g++ -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall is compatible
+=== Sat Sep 27 19:18:37 UTC 2025 === checking -lintlc
+/usr/bin/ld: cannot find -lintlc: No such file or directory
+/usr/bin/ld: cannot find -lintlc: No such file or directory
+collect2: error: ld returned 1 exit status
+=== Sat Sep 27 19:18:37 UTC 2025 === checking -lm
+=== Sat Sep 27 19:18:38 UTC 2025 === checking -lsvml
+/usr/bin/ld: cannot find -lsvml: No such file or directory
+/usr/bin/ld: cannot find -lsvml: No such file or directory
+collect2: error: ld returned 1 exit status
+=== Sat Sep 27 19:18:38 UTC 2025 === checking -lnsl
+=== Sat Sep 27 19:18:38 UTC 2025 === checking -lsocket
+/usr/bin/ld: cannot find -lsocket: No such file or directory
+/usr/bin/ld: cannot find -lsocket: No such file or directory
+collect2: error: ld returned 1 exit status
+=== Sat Sep 27 19:18:39 UTC 2025 === checking -lntl
+/usr/bin/ld: cannot find -lntl: No such file or directory
+/usr/bin/ld: cannot find -lntl: No such file or directory
+collect2: error: ld returned 1 exit status
+=== Sat Sep 27 19:18:39 UTC 2025 === checking -lcrypto
+=== Sat Sep 27 19:18:39 UTC 2025 === checking archiver ar
+=== Sat Sep 27 19:18:40 UTC 2025 === success: archiver ar is ok
+=== Sat Sep 27 19:18:40 UTC 2025 === building cpuid
+=== Sat Sep 27 19:18:40 UTC 2025 === Trying x86.c with gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall...
+cpuid.c: In function 'main':
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:33:3: note: in expansion of macro 'CPUID'
+   33 |   CPUID(0,0,cpuidmax,b0,c0,d0);
+      |   ^~~~~
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:35:3: note: in expansion of macro 'CPUID'
+   35 |   CPUID(1,0,a1,b1,c1,d1);
+      |   ^~~~~
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:36:23: note: in expansion of macro 'CPUID'
+   36 |   if (cpuidmax >= 26) CPUID(26,0,a26,b26,c26,d26);
+      |                       ^~~~~
+=== Sat Sep 27 19:18:41 UTC 2025 === Trying x86.c with gcc -march=native -mtune=native -Os -fwrapv -fPIC -fPIE -gdwarf-4 -Wall...
+cpuid.c: In function 'main':
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:33:3: note: in expansion of macro 'CPUID'
+   33 |   CPUID(0,0,cpuidmax,b0,c0,d0);
+      |   ^~~~~
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:35:3: note: in expansion of macro 'CPUID'
+   35 |   CPUID(1,0,a1,b1,c1,d1);
+      |   ^~~~~
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:36:23: note: in expansion of macro 'CPUID'
+   36 |   if (cpuidmax >= 26) CPUID(26,0,a26,b26,c26,d26);
+      |                       ^~~~~
+=== Sat Sep 27 19:18:41 UTC 2025 === Trying x86.c with gcc -march=native -mtune=native -O2 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall...
+cpuid.c: In function 'main':
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:33:3: note: in expansion of macro 'CPUID'
+   33 |   CPUID(0,0,cpuidmax,b0,c0,d0);
+      |   ^~~~~
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:35:3: note: in expansion of macro 'CPUID'
+   35 |   CPUID(1,0,a1,b1,c1,d1);
+      |   ^~~~~
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:36:23: note: in expansion of macro 'CPUID'
+   36 |   if (cpuidmax >= 26) CPUID(26,0,a26,b26,c26,d26);
+      |                       ^~~~~
+=== Sat Sep 27 19:18:41 UTC 2025 === Trying x86.c with gcc -march=native -mtune=native -O -fwrapv -fPIC -fPIE -gdwarf-4 -Wall...
+cpuid.c: In function 'main':
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:33:3: note: in expansion of macro 'CPUID'
+   33 |   CPUID(0,0,cpuidmax,b0,c0,d0);
+      |   ^~~~~
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:35:3: note: in expansion of macro 'CPUID'
+   35 |   CPUID(1,0,a1,b1,c1,d1);
+      |   ^~~~~
+cpuid.c:12:3: error: impossible constraint in 'asm'
+   12 |   __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+      |   ^~~~~
+cpuid.c:36:23: note: in expansion of macro 'CPUID'
+   36 |   if (cpuidmax >= 26) CPUID(26,0,a26,b26,c26,d26);
+      |                       ^~~~~
+=== Sat Sep 27 19:18:41 UTC 2025 === Trying x86.c with clang -mcpu=native -O3 -fwrapv -Qunused-arguments -fPIC -fPIE -gdwarf-4 -Wall...
+cpuid.c:33:3: error: invalid output constraint '=a' in asm
+  CPUID(0,0,cpuidmax,b0,c0,d0);
+  ^
+cpuid.c:12:39: note: expanded from macro 'CPUID'
+  __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+                                      ^
+cpuid.c:35:3: error: invalid output constraint '=a' in asm
+  CPUID(1,0,a1,b1,c1,d1);
+  ^
+cpuid.c:12:39: note: expanded from macro 'CPUID'
+  __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+                                      ^
+cpuid.c:36:23: error: invalid output constraint '=a' in asm
+  if (cpuidmax >= 26) CPUID(26,0,a26,b26,c26,d26);
+                      ^
+cpuid.c:12:39: note: expanded from macro 'CPUID'
+  __asm volatile(".byte 15;.byte 162":"=a"(a),"=b"(b),"=c"(c),"=d"(d):"a"(func),"c"(leaf):)
+                                      ^
+3 errors generated.
+=== Sat Sep 27 19:18:41 UTC 2025 === Trying midr.c with gcc -march=native -mtune=native -O3 -fwrapv -fPIC -fPIE -gdwarf-4 -Wall...
+410fd083
+=== Sat Sep 27 19:18:42 UTC 2025 === building cryptoint
+cp: cannot stat 'cryptoint/*': No such file or directory
